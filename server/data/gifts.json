@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Juego de Sábanas de Algodón Orgánico",
+    "description": "Sábanas 100% algodón orgánico, suaves y duraderas",
+    "image": "/images/gift1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Almohadas Memoria",
+    "description": "Almohadas ergonómicas con tecnología de memoria",
+    "image": "/images/gift2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Edredón Premium",
+    "description": "Edredón acolchado de plumas de ganso",
+    "image": "/images/gift3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Juego de Toallas Lujo",
+    "description": "Conjunto de toallas de algodón premium",
+    "image": "/images/gift4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Cortinas Blackout",
+    "description": "Cortinas opacas, aislantes térmicas",
+    "image": "/images/gift5.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Espejo Decorativo",
+    "description": "Espejo de pared con marco elegante",
+    "image": "/images/gift6.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Lámpara de Pie LED",
+    "description": "Lámpara moderna con luz ajustable",
+    "image": "/images/gift7.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Set de Velas Aromáticas",
+    "description": "Velas perfumadas de cera natural",
+    "image": "/images/gift8.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Cuadros de Arte",
+    "description": "Tríptico de cuadros decorativos",
+    "image": "/images/gift9.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Macetas Decorativas",
+    "description": "Set de macetas para plantas",
+    "image": "/images/gift10.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Juego de Batería de Cocina",
+    "description": "Batería de 10 piezas antiadherente",
+    "image": "/images/gift11.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Servicio de Porcelana",
+    "description": "Juego de 6 servicios para cenar",
+    "image": "/images/gift12.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Juego de Copas de Vino",
+    "description": "6 copas de cristal tallado",
+    "image": "/images/gift13.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Set de Cubiertos",
+    "description": "Cubiertos de acero inoxidable para 6",
+    "image": "/images/gift14.jpg"
+  },
+  {
+    "id": 15,
+    "title": "Tabla de Corte Mármol",
+    "description": "Tabla grande de mármol con asas",
+    "image": "/images/gift15.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Tetera Eléctrica Premium",
+    "description": "Tetera con control de temperatura",
+    "image": "/images/gift16.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Cafetera Expreso",
+    "description": "Cafetera italiana 9 tazas",
+    "image": "/images/gift17.jpg"
+  },
+  {
+    "id": 18,
+    "title": "Set de Especias Gourmet",
+    "description": "Colección de 12 especias en frascos",
+    "image": "/images/gift18.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Plantas Naturales",
+    "description": "Selección de 3 plantas decorativas",
+    "image": "/images/gift19.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Caja Joyero de Madera",
+    "description": "Joyero artesanal de madera noble",
+    "image": "/images/gift20.jpg"
+  }
+]
